@@ -113,7 +113,9 @@ const stockItems = products.filter(el => {
 
 const electricAndElectronic = products.filter(el => {
     
-    if (el.tags[])
+    for (i in el.tags === "electronic" || el.category === "electronics"){
+        return i
+    }
 })
 
 const searches = products.find(el =>{
