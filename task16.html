@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+
+        }
+        body{
+            background-color: rgb(341,247,252);
+        }
+        div{
+            background-color: #ffffff;
+            font-family:'Courier New', Courier, monospace;
+            color: rgb(73, 72,72);
+            padding: 0.6rem 0.4rem;
+            margin: 0.3rem;
+            box-shadow: rgba(0,0,0,0.16) 0px 0px 14px;
+        }
+        h1{
+            font-weight: 200;
+            font-size: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+    
+</body>
+
+    <script>
+        const obj =[{
+            pname : "wireless headphones",
+            price : 59.99,
+            
+        }, {
+            pname: "electric Kattle",
+            price : 29.99
+
+        },{
+            pname : "yoga mat",
+            price : 19.99,
+            
+        },{
+            pname : "Smart Watch",
+            price : 199.99,
+            
+        },{
+            pname : "coffee maker",
+            price : 89.99,
+            
+        },{
+            pname : "running shoes",
+            price : 120,
+            
+        },]
+        
+        for(i of obj){
+            let div = document.createElement("div");
+            let hearder = document.createElement('h1');
+            hearder.innerText = i.pname;
+            let para = document.createElement('p');
+            para.innerText = `price : ${i.price}`;
+            div.appendChild(hearder)
+            div.appendChild(para) 
+            document.body.appendChild(div);
+        };
+        
+    </script>
+</html>
